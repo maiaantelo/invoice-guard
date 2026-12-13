@@ -1,6 +1,6 @@
 # Invoice Guard: AI-assisted accounts payable for food manufacturing
 
-> **Case study plus a clean-room demo.** I built this during my internship as AI & Automation Analyst Intern at Morski Brands and Penn Food Corporation. The work was part of an initiative delivered with TitleTownTech and the Microsoft AI Co-Innovation Lab. The production system and its data belong to the company and are not in this repository. Everything here was **rewritten from scratch with invented vendors, items and numbers** to show the approach.
+> **Case study plus a clean-room demo.** I was a developer on this Morski Brands project, built with TitleTownTech and the Microsoft AI Co-Innovation Lab during my internship as AI & Automation Analyst Intern at Morski Brands and Penn Food Corporation. The production system and its data belong to the company and are not in this repository. Everything here was **rewritten from scratch with invented vendors, items and numbers** to show the approach.
 
 ## The problem
 
